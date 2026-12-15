@@ -1,6 +1,6 @@
 # ConvergedHub MCP server
 
-Build and launch voice + visual customer experiences from your AI agent.
+The ConvergedHub MCP server, at `https://mcp.convergedhub.com/mcp`: build and launch voice + visual customer experiences from your AI agent.
 
 ConvergedHub is an AI customer experience platform: customers talk, type and see in one conversation, and AI agents finish the job under your rules. The ConvergedHub MCP server lets Claude Code, Cursor, VS Code or any other MCP client work on your ConvergedHub workspace: build a flow with IQ, chat with your assistants, search your knowledge base, read analytics and publish when you're ready.
 

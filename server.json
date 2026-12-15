@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.convergedhub/mcp",
-  "title": "ConvergedHub",
-  "description": "Build and launch voice + visual customer experiences from your AI agent.",
-  "version": "1.0.1",
+  "title": "ConvergedHub MCP server",
+  "description": "ConvergedHub MCP server at mcp.convergedhub.com/mcp: build voice + visual CX from your AI agent.",
+  "version": "1.0.2",
   "websiteUrl": "https://convergedhub.ai/mcp/",
   "repository": {
     "url": "https://github.com/ConvergedHub/convergedhub-mcp",
