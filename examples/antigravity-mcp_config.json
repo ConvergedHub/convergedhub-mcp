@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "convergedhub": {
+      "serverUrl": "https://mcp.convergedhub.com/mcp",
+      "headers": { "Authorization": "Bearer YOUR_API_KEY" }
+    }
+  }
+}

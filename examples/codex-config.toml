@@ -1,0 +1,4 @@
+# ~/.codex/config.toml  (export CONVERGEDHUB_API_KEY first)
+[mcp_servers.convergedhub]
+url = "https://mcp.convergedhub.com/mcp"
+bearer_token_env_var = "CONVERGEDHUB_API_KEY"
