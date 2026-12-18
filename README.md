@@ -125,6 +125,15 @@ Limits as of December 2026. See [Plans, billing and usage](https://docs.converge
 - [API overview](https://docs.convergedhub.ai/api-overview-2558233m0)
 - [convergedhub.ai](https://convergedhub.ai)
 
+What you can build with ConvergedHub, in more depth:
+
+- [AI voice agents](https://convergedhub.ai/ai-voice-agents/)
+- [AI call center](https://convergedhub.ai/ai-call-center/)
+- [AI phone answering service](https://convergedhub.ai/ai-phone-answering-service/)
+- [AI outbound calling](https://convergedhub.ai/ai-outbound-calling/)
+- [AI chatbot with a knowledge base](https://convergedhub.ai/ai-chatbot-knowledge-base/)
+- [Conversational AI platform](https://convergedhub.ai/conversational-ai-platform/)
+
 `server.json` in this repo is the listing published to the [official MCP Registry](https://registry.modelcontextprotocol.io/) as `com.convergedhub/mcp`.
 
 The README and the example configs in this repo are under the [MIT License](LICENSE). The ConvergedHub service itself is covered by ConvergedHub's own terms.
