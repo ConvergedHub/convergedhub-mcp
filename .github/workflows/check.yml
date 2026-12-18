@@ -1,0 +1,32 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "17 6 * * 1" # weekly, so a schema change upstream shows up
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: server.json matches the MCP Registry schema
+        run: |
+          curl -fsSL "$(node -p 'require("./server.json")["$schema"]')" -o /tmp/registry.schema.json
+          npx --yes -p ajv-cli@5 -p ajv-formats@3 ajv validate --spec=draft7 --strict=false -c ajv-formats -s /tmp/registry.schema.json -d server.json
+      - name: glama.json matches Glama's schema
+        run: |
+          curl -fsSL https://glama.ai/mcp/schemas/server.json -o /tmp/glama.schema.json
+          npx --yes -p ajv-cli@5 ajv validate --spec=draft7 --strict=false -s /tmp/glama.schema.json -d glama.json
+      - name: client examples use the server address and no real keys
+        run: node scripts/check-examples.mjs
+      - name: Codex example is valid TOML
+        run: python3 -c "import tomllib; tomllib.load(open('examples/codex-config.toml','rb'))"
